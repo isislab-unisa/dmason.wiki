@@ -1,4 +1,4 @@
-# D-MASON System Management
+# System Management
 After running Master and Workers it is possible manage them using the System Management, in particulary the user can do the following:
 - Monitor the workers status and new connected workers
 - View status and progress of the submitted simulations
@@ -8,4 +8,11 @@ For accessing to web console a browser is needed. The master for default is list
 
 After the main page is loaded the user should see a similar scenario 
 
-![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring.png)
+>![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring_and_workers.png)
+
+This page is named ***Monitoring*** page. Here it is possible see all workers connected to Master, select a set of them and submit a simulation.
+In above example there are 2 connected workers, each one shows few informations:
+- CPU load
+- JVM Heap space
+- Worker IP
+- Available slots number
