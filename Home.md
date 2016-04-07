@@ -6,7 +6,7 @@
 - [System Management][sysmanagement]
 
 
-[whaisdmason]: <https://github.com/isislab-unisa/dmason/wiki/whaisdmason>
-[releases]: <https://github.com/isislab-unisa/dmason/wiki/releases>
-[newsimulation]: <https://github.com/isislab-unisa/dmason/wiki/newsimulation>
+[whaisdmason]: <https://github.com/isislab-unisa/dmason/wiki/What-is-DMASON?>
+[releases]: <https://github.com/isislab-unisa/dmason/wiki/Releases-History>
+[newsimulation]: <https://github.com/isislab-unisa/dmason/wiki/New-Distributed-Simulation>
 [sysmanagement]: <https://github.com/isislab-unisa/dmason/wiki/System-Management>
