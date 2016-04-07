@@ -8,4 +8,4 @@ For accessing to web console a browser is needed. The master for default is list
 
 After the main page is loaded the user should see a similar scenario 
 
-![System Management: Monitoring page](dmason/resources/systemmanagement/documentation/images/monitoring.png)
+![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring.png)
