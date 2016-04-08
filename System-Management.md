@@ -56,8 +56,19 @@ Once each field has been filled, it is possible to submit the simulation on work
 ## <a name="simulations"></a>Simulations
 After submitting a simulation the visualization will be redirected to Simulations page.
 
-A page example is represent in the following picture
+Each not terminated submitted simulation will be displayed in this page. An example is the following
 
 ![System Management: Simulations](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/Simulations.png)
+
+In this example we have only one simulation, and we can see few information about it.
+
+The following picture shows what are the informations.
+
+![System Management: Simulation status](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/delete_submit.png)
+
+Now the user has two alternatives:
+- delete the previously submitted simulation ( He might have wrong to set some configuration parameters in the previous step )
+- starting the simulation
+
 
 ## <a name="history"></a>History
