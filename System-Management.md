@@ -14,9 +14,9 @@ For each above mentioned functionalities, the System Management provides an own 
 
 It is possible to switch from a page to another one by Control Panel, as in figure:
 
-> ![System Management: Sidebar](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/control_panel.png)
+> ![System Management: Sidebar](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/control_panel.png)
 
-For default the Control Panel is hidden, to display it is enough to click the following button  ![System Management: Menu button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/sidebar_button.png)
+For default the Control Panel is hidden, to display it is enough to click the following button  ![System Management: Menu button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/sidebar_button.png)
 
 ## <a name="monitoring"></a>Monitoring
 
@@ -26,7 +26,7 @@ In this page is possible:
 
 An example as this page is displayed is the following
 
->![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring_and_workers.png)
+>![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/monitoring_and_workers.png)
 
 In the above example there are 2 connected workers, each one shows few informations:
 - CPU load
@@ -38,12 +38,12 @@ This informations are dynamic, so the user can monitor the status of each worker
 
 For submitting a simulation is needed select some workers and press Add Button
 
-![System Management: Add Simulation Button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/add_sim_button.png)
+![System Management: Add Simulation Button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/add_sim_button.png)
 
 
 After press the add simulation button, it will show a pop-up window in which the user can configure the simulation, as in figure
 
-![System Management: Add Simulation](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/submitSim_form.png)
+![System Management: Add Simulation](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/submitSim_form.png)
 
 Here is possible to choose a simulation from Example simulation list or upload a own simulation. In the first case, a drop down menu will show you the available simulations to submit, in the second case, indeed, it will show you a window from which you can select the file to submit. 
 
