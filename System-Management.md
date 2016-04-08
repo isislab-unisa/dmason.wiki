@@ -1,5 +1,5 @@
 # System Management
-After running Master and Workers it is possible manage them using the System Management, in particulary the user can do the following:
+After running Master and Workers it is possible to manage them using the System Management, in particulary the user can do the following:
 - Monitor the workers status and new connected workers
 - View status and progress of the submitted simulations
 - View the terminated simulations and own log files
