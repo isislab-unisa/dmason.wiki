@@ -47,5 +47,6 @@ After press the add simulation button, it will show a pop-up window in which the
 
 Here is possible to choose a simulation from Example simulation list or upload a own simulation. In the first case, a drop down menu will show you the available simulations to submit, in the second case, indeed, it will show you a window from which you can select the file to submit. 
 
+In the section ***Parameters*** is possible to configure the simulation by assigning a value to each attribute, after that is possible to submit the simulation. 
 ## <a name="simulations"></a>Simulations
 ## <a name="history"></a>History
