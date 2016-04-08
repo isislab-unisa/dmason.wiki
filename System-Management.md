@@ -20,13 +20,15 @@ For default the Control Panel is hidden, to display it is enough to click the fo
 
 ## <a name="monitoring"></a>Monitoring
 
-In this page is possible see all workers connected to Master, select a set of them and submit a simulation.
-An example page is
+In this page is possible:
+ - See all workers connected to Master
+ - Select a set of Worker and submit on them a simulation
+
+An example of how this page is displayed is the following
 
 >![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring_and_workers.png)
 
-
-In this example there are 2 connected workers, each one shows few informations:
+In the above example there are 2 connected workers, each one shows few informations:
 - CPU load
 - JVM Heap space
 - Worker IP
