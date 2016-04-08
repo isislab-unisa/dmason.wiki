@@ -55,6 +55,7 @@ Once each field has been filled, it is possible to submit the simulation on work
 
 ## <a name="simulations"></a>Simulations
 After submitting a simulation the visualization will be redirected to Simulations page.
+
 A this page example is represent in the following picture
 
 ![System Management: Simulations](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/Simulations.png)
