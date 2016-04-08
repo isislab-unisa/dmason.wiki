@@ -60,7 +60,7 @@ Each not terminated submitted simulation will be displayed in this page. An exam
 
 ![System Management: Simulations](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/Simulations.png)
 
-In this example we have only one simulation, and we can see few information about it.
+In this example we have only one simulation, and we can see few informations about it.
 
 The following picture shows what are the informations.
 
