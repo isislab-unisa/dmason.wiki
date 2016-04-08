@@ -6,6 +6,16 @@ After running Master and Workers it is possible manage them using the System Man
 
 For accessing to web console a browser is needed. The master for default is listening on port 8080, so for displaying the System Management from the same Master machine the link to use is localhost, otherwise the link is the Master's ip, in both cases the link is followed by port number.  For example if the Master's ip is 172.18.16.88, then for accessing to System Management the user should type http://172.18.16.88:8080.
 
+For each above functionality mentioned, the System Management provides an own page. So we have the following pages:
+
+- ***Monitoring***
+- ***Simulations***
+- ***History***
+
+It is possible to switch from page to another by right sidebar, as in figure:
+
+> ![System Management: Sidebar](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/control_panel.png)
+
 After the main page is loaded the user should see a similar scenario 
 
 >![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring_and_workers.png)
