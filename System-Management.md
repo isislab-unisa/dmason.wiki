@@ -24,7 +24,7 @@ In this page is possible:
  - See all workers connected to Master
  - Select a set of Worker and submit on them a simulation
 
-An example of how this page is displayed is the following
+An example as this page is displayed is the following
 
 >![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring_and_workers.png)
 
@@ -33,6 +33,11 @@ In the above example there are 2 connected workers, each one shows few informati
 - JVM Heap space
 - Worker IP
 - Available slots number
+
+This informations are dynamic, so the user can monitor the status of each worker every time. 
+For submitting a simulation is needed select some workers and press Add Button
+
+![System Management: Add Simulation Button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/add_sim_button.png)
 
 ## <a name="simulations"></a>Simulations
 ## <a name="history"></a>History
