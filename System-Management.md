@@ -45,7 +45,7 @@ After press the add simulation button, it will show a pop-up window in which the
 
 ![System Management: Add Simulation](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/submitSim_form.png)
 
-Here is possible to choose a simulation from Example simulation list or upload own simulation. In the first case, a drop down menu will show you the available simulation to submit, in the second choice, indeed, it will show you a window from choose the file to submit. 
+Here is possible to choose a simulation from Example simulation list or upload a own simulation. In the first case, a drop down menu will show you the available simulations to submit, in the second case, indeed, it will show you a window from which you can select the file to submit. 
 
 ## <a name="simulations"></a>Simulations
 ## <a name="history"></a>History
