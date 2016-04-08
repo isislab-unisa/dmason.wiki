@@ -8,9 +8,9 @@ For accessing to web console a browser is needed. The master for default is list
 
 For each above mentioned functionalities, the System Management provides an own page. So we have the following pages:
 
-- ***Monitoring***
-- ***Simulations***
-- ***History***
+- ***[Monitoring](#monitoring)***
+- ***[Simulations](#simulations)***
+- ***[History](#history)***
 
 It is possible to switch from a page to another one by Control Panel, as in figure:
 
@@ -18,13 +18,19 @@ It is possible to switch from a page to another one by Control Panel, as in figu
 
 For default the Control Panel is hidden, to display it is enough to click the following button  ![System Management: Menu button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/sidebar_button.png)
 
-After the main page is loaded the user should see a similar scenario 
+## <a name="monitoring"></a>Monitoring
+
+In this page is possible see all workers connected to Master, select a set of them and submit a simulation.
+An example page is
 
 >![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring_and_workers.png)
 
-This page is the ***Monitoring*** page. Here it is possible see all workers connected to Master, select a set of them and submit a simulation.
-In above example there are 2 connected workers, each one shows few informations:
+
+In this example there are 2 connected workers, each one shows few informations:
 - CPU load
 - JVM Heap space
 - Worker IP
 - Available slots number
+
+## <a name="simulations"></a>Simulations
+## <a name="history"></a>History
