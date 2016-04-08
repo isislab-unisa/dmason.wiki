@@ -51,5 +51,7 @@ At this point it is possible to configure the simulation by the following two se
 - ***Partitioning***: is the simulation partitioning kind (see D-Mason architecture)
 - ***Parameters***: few attributes for setting the simulation
 
+Once each field has been filled, it is possible to submit the simulation on worker. 
+
 ## <a name="simulations"></a>Simulations
 ## <a name="history"></a>History
