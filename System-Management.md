@@ -35,9 +35,17 @@ In the above example there are 2 connected workers, each one shows few informati
 - Available slots number
 
 This informations are dynamic, so the user can monitor the status of each worker every time. 
+
 For submitting a simulation is needed select some workers and press Add Button
 
 ![System Management: Add Simulation Button](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/add_sim_button.png)
+
+
+After press the add simulation button, it will show a pop-up window in which the user can configure the simulation, as in figure
+
+![System Management: Add Simulation](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/submitSim_form.png)
+
+Here is possible to choose a simulation from Example simulation list or upload own simulation. In the first case, a drop down menu will show you the available simulation to submit, in the second choice, indeed, it will show you a window from choose the file to submit. 
 
 ## <a name="simulations"></a>Simulations
 ## <a name="history"></a>History
