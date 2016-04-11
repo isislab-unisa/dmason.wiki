@@ -62,7 +62,7 @@ Each not terminated submitted simulation will be displayed in this page. An exam
 
 In this example we have only one simulation, and we can see few informations about it.
 
-The following picture shows what are the informations.
+The following picture shows what the informations are.
 
 ![System Management: Simulation status](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/delete_submit.png)
 
