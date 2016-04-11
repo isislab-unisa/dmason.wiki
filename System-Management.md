@@ -70,5 +70,7 @@ Now the user has two alternatives:
 - delete the previously submitted simulation ( He might have wrong to set some configuration parameters in the previous step )
 - starting the simulation
 
+In the first case, a delete button will show when the cursor will be on the tile. In the second case, for running a simulation just click on play button.
+When the simulation is running, some informations will update, as steps number, while if the user click on the simulation information box, will be displayed an addition view, which will show you, some extra informations, as a simulation logs preview, a button for downloading the current logs, an CPU average indicator about workers engaged in simulation, and so on. 
 
 ## <a name="history"></a>History
