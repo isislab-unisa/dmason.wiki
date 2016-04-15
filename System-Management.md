@@ -51,7 +51,7 @@ At this point it is possible to configure the simulation by the following two se
 - ***Partitioning***: is the simulation partitioning kind (see D-Mason architecture)
 - ***Parameters***: few attributes for setting the simulation
 
-Once each field has been filled, it is possible to submit the simulation on worker. 
+Once each field has been filled, it is possible to submit the simulation on workers. 
 
 ## <a name="simulations"></a>Simulations
 After submitting a simulation the visualization will be redirected to Simulations page.
