@@ -68,7 +68,7 @@ The following picture shows what the informations are.
 
 Now the user has two alternatives:
 - ***delete*** the previously submitted simulation ( He might have wrong to set some configuration parameters in the previous step )
-- ***starting*** the simulation
+- ***start*** the simulation
 
 For the first case a delete button, which is showed in the previous picture, it will be visible on hover on the tile. 
 Otherwise, for running a simulation just click on play button.
