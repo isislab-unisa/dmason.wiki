@@ -80,5 +80,6 @@ When the simulation is running, some informations will be updated, as steps numb
 When the simulation is running, only a file log preview is available, but in the other hand, the download will give all file filled until that time. The user can display the log preview clicking the respective log file under Log files section, for downloading them, indeed, a download button is provided. The file log content is related to simulation used. 
 
 ![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/preview_log.png)
+
 *this is a caption*
 ## <a name="history"></a>History
