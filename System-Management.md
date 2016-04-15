@@ -4,7 +4,7 @@ After running Master and Workers it is possible to manage them using the System 
 - View status and progress of the submitted simulations
 - View the terminated simulations and own log files
 
-For accessing to web console a browser is needed. The master for default is listening on port 8080, so for displaying the System Management from the same Master machine the link to use is localhost, otherwise the link is the Master's ip, in both cases the link is followed by port number.  For example if the Master's ip is 172.18.16.88, then for accessing to System Management the user should type http://172.18.16.88:8080.
+To access at web console a browser is needed. The master for default is listening on port 8080, so to display the System Management from the same Master machine the link to use is localhost, otherwise the link is the Master's ip, in both cases the link is followed by port number.  For example if the Master's ip is 172.18.16.88, then for accessing to System Management the user should type http://172.18.16.88:8080.
 
 For each above mentioned functionalities, the System Management provides an own page. So we have the following pages:
 
@@ -76,4 +76,6 @@ Otherwise, for running a simulation just click on play button.
 When the simulation is running, some informations will be updated, as steps number, in addition, if the user click on the simulation information box (the tail), it will be displayed a view which will show you some extra informations, as a simulation logs preview, a button for downloading the current logs, an CPU average indicator about workers engaged in simulation, and so on. An example is the following
 
 ![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/simulation_progress_view.png)
+
+
 ## <a name="history"></a>History
