@@ -81,5 +81,5 @@ When the simulation is running, only a file log preview is available, but in the
 
 ![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/preview_log.png)
 
-*this is a caption*
+*An log example preview. In this case for each step, every agent writes own position*
 ## <a name="history"></a>History
