@@ -82,4 +82,9 @@ When the simulation is running, only a file log preview is available, but in the
 ![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/preview_log.png)
 
 *An log example preview. In this case for each step, every agent writes own position*
+
 ## <a name="history"></a>History
+
+Either terminated or stopped simulations will be shown in this section. Here it is possible to download all the log files and to see summary informations, like the time which the simulation has taken to end.
+
+![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/history/simulation_info_resume.png)
