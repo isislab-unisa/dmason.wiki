@@ -24,7 +24,7 @@ In this page is possible:
  - See all workers connected to Master
  - Select a set of Worker and submit on them a simulation
 
-An example as this page is displayed is the following
+A preview of this page is the following
 
 >![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/monitoring_and_workers.png)
 
