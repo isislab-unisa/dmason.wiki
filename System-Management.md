@@ -28,7 +28,7 @@ A preview of this page is the following
 
 >![System Management: Monitoring page](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/monitoring/monitoring_and_workers.png)
 
-In the above example there are 2 connected workers, each one shows few informations:
+The above picture shows 2 connected workers, each one shows few informations:
 - CPU load
 - JVM Heap space
 - Worker IP
