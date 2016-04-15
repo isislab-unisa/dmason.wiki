@@ -72,6 +72,7 @@ Now the user has two alternatives:
 
 For the first case a delete button, which is showed in the previous picture, it will be visible on hover on the tile. 
 Otherwise, for running a simulation just click on play button.
+
 When the simulation is running, some informations will update, as steps number, while if the user click on the simulation information box, it will be displayed an addition view, which will show you, some extra informations, as a simulation logs preview, a button for downloading the current logs, an CPU average indicator about workers engaged in simulation, and so on. An example is the following
 
 ![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/simulations/simulation_progress_view.png)
