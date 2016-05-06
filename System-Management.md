@@ -1,4 +1,4 @@
-# System Management
+#**System Management**
 After running Master and Workers it is possible to manage them using the System Management, in particulary the user can do the following:
 - Monitor the workers status and new connected workers
 - View status and progress of the submitted simulations
@@ -89,3 +89,6 @@ When the simulation is running, only a file log preview is available, but in the
 Either terminated or stopped simulations will be shown in this section. Here it is possible to download all the log files and to see summary informations, like the time which the simulation has taken to end.
 
 ![System Management: Simulation progress](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/history/simulation_info_resume.png)
+
+#How to create a Simulation
+To take advantage of **DMason System Management** , you have to choose or to write a mason simulation and you have to create a distributed version for DMason. After this you can create the **_jar file_** of the simulation. 
