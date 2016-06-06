@@ -116,8 +116,8 @@ In Particles there are two fields, the first containing the agents, the second o
 
 In order to add particles to the schedule, it is possible to use scheduleRepeating(), that allows to schedule agents repeatedly, and to add particles to the field there is setObjectLocation(). In DParticles there is the method createDSparseGrid2D of the class DSparseGrid2DFactory for creating a new distributed field. Note that it is necessary to use a factory to choose the kind of field partition. The agent initial position is computed by the method setAvailableRandomLocation() and to add particles in the schedule it is necessary to use the method scheduleOnce(), because in the next step a certain agent could not stay in the same part of the field, so using scheduleRepeating() will not delete the particle from the schedule. Finally there are other three new methods: a getter method for returning the subclass of the DistributedState, a method for adding an agent with a given position in the field, a method for attaching a portrayal to an agent.
 
-``` java
 **Class Particles**
+``` java
 public class Particles extends SimState {
     public DoubleGrid2D trails;
     public SparseGrid2D particles;
