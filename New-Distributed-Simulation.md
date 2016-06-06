@@ -1,5 +1,5 @@
 #New Distributed Simulation
-In the following guide we provide a step-by-step guide to the process of __simulation parallelization__ of a mason simulation. 
+In the following guide we provide a step-by-step guide to the process of __simulation parallelization__ of a MASON simulation. 
 
 Usually a MASON simulation package is composed by three classes:
 * A class that implements the agent simulated by the application
@@ -35,6 +35,110 @@ public Particle(int xdir, int ydir) {
     this.ydir = ydir;
 }
 ...
+```
+DParticle has two constructors: the first is empty and it is useful for object serialization, the second one has as parameter a subclass of the abstract class DistributedState.
+
+
+```java
+...
+public class DParticle extends RemoteParticle<Int2D> {
+    public int xdir; // -1, 0, or 1
+    public int ydir; // -1, 0, or 1
+    public DParticle(){ }
+    public DParticle(DistributedState state) {
+        super(state);
+    }
+...
+```
+In order to distribute a MASON simulation it is necessary to change some parts of the agent logic. In the original MASON version each particle, on each step, performs a collision avoidance routine by checking whether the location it is moving to is already occupied by another particle or not.
+
+
+
+```java
+...
+public void step(SimState state) {
+    ...
+    if (randomize) {
+        xdir = tut.random.nextInt(3) - 1;
+        ydir = tut.random.nextInt(3) - 1;
+        randomize = false;
+    }
+    ...
+    // set my new location
+    Int2D newloc = new Int2D(newx, newy);
+    tut.particles.setObjectLocation(this, newloc);
+
+    // randomize everyone at that location if need be
+    Bag p = tut.particles.getObjectsAtLocation(newloc);
+    if (p.numObjs > 1) {
+        for (int x = 0; x < p.numObjs; x++)
+            ((Particle)(p.objs[x])).randomize = true;
+    }
+}
+...
+```
+The distributed version is slightly different because it first checks if the new location is occupied and, in this case, it randomizes its direction and move to the new location by using the method setDistributedObjectLocation.
+
+```java
+...
+public void step(SimState state) {
+    DParticles tut = (DParticles)state;
+    Int2D location = tut.particles.getObjectLocation(this);
+    Bag p = tut.particles.getObjectsAtLocation(location);
+    tut.trails.setDistributedObjectLocation(1.0, location,state);
+    if (p.numObjs > 1) {
+        xdir = tut.random.nextInt(3) - 1;
+        ydir = tut.random.nextInt(3) - 1;
+    }
+    int newx = location.x + xdir;
+    int newy = location.y + ydir;
+
+    if (newx < 0) { newx++; xdir = -xdir; }
+    else if (newx >= tut.trails.getWidth()) {newx--; xdir = -xdir; }
+
+    if (newy < 0) { newy++ ; ydir = -ydir; }
+    else if (newy >= tut.trails.getHeight()) {newy--; ydir = -ydir; }
+
+    Int2D newloc = new Int2D(newx,newy);
+    tut.particles.setDistributedObjectLocation(newloc, this, state);
+...
+}
+...
+```
+
+#From Particles to DParticles
+
+Particles extends the SimState class while DParticles extends DistributedState, parameterized with Int2D object-type.
+
+DParticles contains three other variables indicating, respectively, width and height of the field and the way of partitioning the field (that can be one or two dimensional). Particles has just one constructor that has as parameter the random generator seed while DParticles constructor has as input an objects array, containing several parameters specific for the distributed simulation (e.g. network address, port, etc...).
+
+In Particles there are two fields, the first containing the agents, the second one containing the trails. The creation of the fields and the placement of the agents in them are carried out by a simple loop that instantiates new particles with a random position and direction and place them in the proper field.
+
+In order to add particles to the schedule, it is possible to use scheduleRepeating(), that allows to schedule agents repeatedly, and to add particles to the field there is setObjectLocation(). In DParticles there is the method createDSparseGrid2D of the class DSparseGrid2DFactory for creating a new distributed field. Note that it is necessary to use a factory to choose the kind of field partition. The agent initial position is computed by the method setAvailableRandomLocation() and to add particles in the schedule it is necessary to use the method scheduleOnce(), because in the next step a certain agent could not stay in the same part of the field, so using scheduleRepeating() will not delete the particle from the schedule. Finally there are other three new methods: a getter method for returning the subclass of the DistributedState, a method for adding an agent with a given position in the field, a method for attaching a portrayal to an agent.
+
+``` java
+__Class Particles__
+public class Particles extends SimState {
+    public DoubleGrid2D trails;
+    public SparseGrid2D particles;
+    ...
+    public Particles(long seed) {
+        super(seed);
+    }
+    public void start() {
+        ...
+        for(int i=0 ; i<numParticles ; i++) {
+            p = new Particle(random.nextInt(3) - 1, random.nextInt(3) - 1); // random direction
+            schedule.scheduleRepeating(p);
+            ...
+            particles.setObjectLocation(p,new Int2D(x,y)); // random location
+        }
+    }
+    public static void main(String[] args) {
+        doLoop(Particles.class, args);
+        System.exit(0);
+    }
+}
 ```
 
 ... [under construction]
