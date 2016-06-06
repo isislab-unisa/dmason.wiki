@@ -225,4 +225,41 @@ public class DParticles extends DistributedState<Int2D> {
 }
 
 ```
-... [under construction]
+
+#From ParticlesWithUI to DParticlesWithUI
+
+There are few differences between original ParticlesWithUI and the its distributed version, DParticlesWithUI. They both extend the class GUIState, responsible of instantiating all graph- ics elements; DParticlesWithUI has a constructor for passing to DParticles the objects array and it has to store in a String the region identifier, in order to show which region it is simulating (e.g. 0-0 means the upper-left part of the grid partitioned field).
+**Class ParticlesWithUI**
+```java
+public class ParticlesWithUI extends GUIState {
+    ...
+    public static void main(String[] args) {
+    ParticlesWithUI t = new ParticlesWithUI();
+        t.createController();
+    }
+    public ParticlesWithUI() {
+        super(new Tutorial3(System.currentTimeMillis()));
+    }
+    public ParticlesWithUI(SimState state) {
+        super(state);
+    }
+    ...
+}
+```
+
+**Class DParticlesWithUI**
+```java
+public class DParticlesWithUI extends GUIState {
+    ...
+    public static String name;
+    ...
+    public DParticlesWithUI(Object[] args) {
+        super(new DParticles(args));
+        name = String.valueOf(args[7]) + "" + (String.valueOf(args[8]));
+    }
+    public static String getName() {
+        return "Peer: <"+name+">";
+    }
+    ...
+}
+```
