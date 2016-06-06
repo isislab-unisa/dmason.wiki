@@ -21,7 +21,7 @@ The package Particles is composed by three classes:
 * ParticlesWithUI: it allows to run simulations with a GUI.
 
 
-#From Particle to DParticle
+##From Particle to DParticle
 
 The original Particle has to implement the Steppable interface and, in particular, the method step(), containing the agent logic. In the same way RemoteParticle is an abstract class that has to implement RemotePositionedAgent, that is the D-MASON interface containing the necessary logic for the distributed agent. Finally DParticle extends RemoteParticle and implements the logic of the agent.
 
