@@ -106,7 +106,7 @@ public void step(SimState state) {
 ...
 ```
 
-#From Particles to DParticles
+##From Particles to DParticles
 
 Particles extends the SimState class while DParticles extends DistributedState, parameterized with Int2D object-type.
 
@@ -226,7 +226,7 @@ public class DParticles extends DistributedState<Int2D> {
 
 ```
 
-#From ParticlesWithUI to DParticlesWithUI
+##From ParticlesWithUI to DParticlesWithUI
 
 There are few differences between original ParticlesWithUI and the its distributed version, DParticlesWithUI. They both extend the class GUIState, responsible of instantiating all graph- ics elements; DParticlesWithUI has a constructor for passing to DParticles the objects array and it has to store in a String the region identifier, in order to show which region it is simulating (e.g. 0-0 means the upper-left part of the grid partitioned field).
 **Class ParticlesWithUI**
