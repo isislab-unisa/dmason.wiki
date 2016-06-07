@@ -146,20 +146,14 @@ public class DParticles extends DistributedState<Int2D> {
      protected DSparseGrid2D particles;
     protected DDoubleGrid2D trails;
     protected SparseGridPortrayal2D p;
-    
-    
+
     public int gridWidth ;
     public int gridHeight ;   
     public int MODE;
-	
-   
+  
     private String topicPrefix = "";
-    
 
-    public DParticles() {
-		super();
-	
-	}
+    public DParticles(){ super();}
     
     public DParticles(GeneralParam params, String prefix)
     {    	
@@ -168,7 +162,6 @@ public class DParticles extends DistributedState<Int2D> {
     	this.topicPrefix=prefix;
     	gridWidth=params.getWidth();
     	gridHeight=params.getHeight();
-    
     } 
     
     /**
@@ -185,18 +178,13 @@ public class DParticles extends DistributedState<Int2D> {
     	gridWidth=params.getWidth();
     	gridHeight=params.getHeight();
     	topicPrefix=prefix;
-    
     }
     
-    
-
     @Override
-	public void start()
-    {
-    	super.start();
+    public void start(){
+     super.start();
 
-        try 
-        {
+     try{
         	
         particles = DSparseGrid2DFactory.createDSparseGrid2D(gridWidth, gridHeight,this,
                     super.AOI,TYPE.pos_i,TYPE.pos_j,super.rows,super.columns,MODE,
@@ -207,34 +195,30 @@ public class DParticles extends DistributedState<Int2D> {
 			
 		    init_connection();
 		  
-        }catch (DMasonException e) { e.printStackTrace();}
+     }catch (DMasonException e) { e.printStackTrace();}
       
-        DParticle p=new DParticle(this);
+     DParticle p=new DParticle(this);
         
-        while(particles.size() != super.NUMAGENTS){		
-            p.setPos(particles.getAvailableRandomLocation());
-            p.xdir = random.nextInt(3)-1;
-            p.ydir = random.nextInt(3)-1;
+     while(particles.size() != super.NUMAGENTS){		
+        p.setPos(particles.getAvailableRandomLocation());
+        p.xdir = random.nextInt(3)-1;
+        p.ydir = random.nextInt(3)-1;
 
-            if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
-            {		
-           	schedule.scheduleOnce(schedule.getTime()+1.0,p);
+        if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
+        {		
+          schedule.scheduleOnce(schedule.getTime()+1.0,p);
            		
-           	if(particles.size() != super.NUMAGENTS)	p=new DParticle(this);
-            }
+          if(particles.size() != super.NUMAGENTS) p=new DParticle(this);
+        }
         }
              
         // Schedule the decreaser
         Steppable decreaser = new Steppable()
         {
             @Override
-			public void step(SimState state)
-            {
-            	trails.multiply(0.9);
-            }
+	    public void step(SimState state) { trails.multiply(0.9); }
             static final long serialVersionUID = 6330208160095250478L;
         };
-            
         schedule.scheduleRepeating(Schedule.EPOCH,2,decreaser,1);
     }
 
