@@ -198,35 +198,32 @@ public class DParticles extends DistributedState<Int2D> {
         try 
         {
         	
-        	particles = DSparseGrid2DFactory.createDSparseGrid2D(gridWidth, gridHeight,this,super.AOI,TYPE.pos_i,TYPE.pos_j,super.rows,super.columns,MODE, "particles", topicPrefix,false);
-        	trails = DDoubleGrid2DFactory.createDDoubleGrid2D(gridWidth, gridHeight,this,super.AOI,TYPE.pos_i,TYPE.pos_j,super.rows,super.columns,MODE,0,false,"trails",topicPrefix,false);
+        particles = DSparseGrid2DFactory.createDSparseGrid2D(gridWidth, gridHeight,this,
+                    super.AOI,TYPE.pos_i,TYPE.pos_j,super.rows,super.columns,MODE,
+                    "particles", topicPrefix,false);
+        trails = DDoubleGrid2DFactory.createDDoubleGrid2D(gridWidth,gridHeight,this,
+                    super.AOI,TYPE.pos_i,TYPE.pos_j,super.rows,super.columns,MODE,
+                    0,false,"trails",topicPrefix,false);
 			
 		    init_connection();
 		  
         }catch (DMasonException e) { e.printStackTrace();}
       
-
         DParticle p=new DParticle(this);
         
-        while(particles.size() != super.NUMAGENTS)
-        {		
-        	p.setPos(particles.getAvailableRandomLocation());
-           
+        while(particles.size() != super.NUMAGENTS){		
+            p.setPos(particles.getAvailableRandomLocation());
             p.xdir = random.nextInt(3)-1;
             p.ydir = random.nextInt(3)-1;
-            
-        
-            
-           	if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
-           	{		
-           		schedule.scheduleOnce(schedule.getTime()+1.0,p);
+
+            if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
+            {		
+           	schedule.scheduleOnce(schedule.getTime()+1.0,p);
            		
-           		if(particles.size() != super.NUMAGENTS)
-           			p=new DParticle(this);
-           	}
+           	if(particles.size() != super.NUMAGENTS)	p=new DParticle(this);
+            }
         }
-        
-     
+             
         // Schedule the decreaser
         Steppable decreaser = new Steppable()
         {
@@ -239,14 +236,6 @@ public class DParticles extends DistributedState<Int2D> {
         };
             
         schedule.scheduleRepeating(Schedule.EPOCH,2,decreaser,1);
- 
-    	try {
-    		if(getTrigger()!=null)
-    			getTrigger().publishToTriggerTopic("Simulation cell "+particles.cellType+" ready...");
-		} catch (Exception e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
     }
 
     public static void main(String[] args)
@@ -258,29 +247,18 @@ public class DParticles extends DistributedState<Int2D> {
     static final long serialVersionUID = 9115981605874680023L;
 	
 	@Override
-	public DistributedField2D getField() 
-	{
-		return particles;
-	}
+	public DistributedField2D getField(){ return particles; }
 
 	@Override
-	public SimState getState() 
-	{
-		return this;
-	}
+	public SimState getState(){ return this; }
 
 	@Override
-	public void addToField(RemotePositionedAgent<Int2D> rm,Int2D loc) 
-	{		
+	public void addToField(RemotePositionedAgent<Int2D> rm,Int2D loc){		
 		particles.setObjectLocation(rm, loc);
 	}
-
-	
-	public boolean setPortrayalForObject(Object o) 
-	{
-		if(p!=null)
-		  {
-			 p.setPortrayalForObject(o, new sim.portrayal.simple.OvalPortrayal2D(Color.YELLOW) );
+	public boolean setPortrayalForObject(Object o){
+		if(p!=null){
+	            p.setPortrayalForObject(o, new sim.portrayal.simple.OvalPortrayal2D(Color.YELLOW) );
 		    return true;
 		  }
 		return false;
