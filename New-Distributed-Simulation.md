@@ -110,7 +110,7 @@ public void step(SimState state) {
 
 Particles extends the SimState class while DParticles extends DistributedState, parameterized with Int2D object-type.
 
-DParticles contains three other variables indicating, respectively, width and height of the field and the way of partitioning the field (that can be one or two dimensional). Particles has just one constructor that has as parameter the random generator seed while DParticles constructor has as input an objects array, containing several parameters specific for the distributed simulation (e.g. network address, port, etc...).
+DParticles contains three other variables indicating, respectively, width and height of the field and the way of partitioning the field (that can be one or two dimensional). Particles has just one constructor that has as parameter the random generator seed while DParticles constructor has as input a GeneralParams object, which wraps several parameters specific for the distributed simulation (e.g. network address, port, etc...).
 
 In Particles there are two fields, the first containing the agents, the second one containing the trails. The creation of the fields and the placement of the agents in them are carried out by a simple loop that instantiates new particles with a random position and direction and place them in the proper field.
 
