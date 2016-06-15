@@ -4,7 +4,7 @@
 - [Releases History][releases]
 - [Make new Distributed simulation from MASON simulation][newsimulation]
 - [System Management][sysmanagement]
-- [Banchmarks][benchmarks]
+- [Benchmarks][benchmarks]
 
 [whaisdmason]: <https://github.com/isislab-unisa/dmason/wiki/What-is-DMASON%3F>
 [releases]: <https://github.com/isislab-unisa/dmason/wiki/Releases-History>
