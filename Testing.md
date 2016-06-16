@@ -4,5 +4,5 @@ Each test will expose the purpose and which parameter it will test.
 
 The test are divided by category:
 
-[Simulations]: (http://)
-[DMASON-Core]: (http://)
+[Simulations]: (, "Simulations")
+[DMASON-Core]: (, "DMASON-core")
