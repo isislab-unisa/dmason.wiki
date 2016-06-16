@@ -7,15 +7,13 @@ HPC 8 DELL™ PowerEdge™ PowerEdge C6220:
 *     Hard Drive: 6 x 1TB
 *     Network: 2 x Intel Corporation I350 Gigabit, 2 x Intel Corporation 82599EB 10-Gigabit SFI/SFP+
 
-
-
-# Strong scalability
-This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
-
-We have some simulation configurations to run. Each configuration has the following fields:
+The field below describe a simulation configuration:
 * **AOI**:       Area of interest
 * **NumAgents**: Number of agents to simulate
 * **Width**:     Simulation field width
 * **Heigth**:    Simulation field width
 * **Rows**:      Rows number used for simulation field partitioning
 * **Columns**:   Columns number used for simulation field partitioning
+
+# Strong scalability
+This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
