@@ -27,6 +27,7 @@ The banckmark has been performed wih the following configuration using a **unifo
 * **Columns**:   [1-8]
 
 Both rows and colums value changes following this mapping:
+
 | LPs | Rows | Columns | LPs for node |
 |:---:|:----:|:-------:|:------------:|
 |  2  |   2  |    1    |       1      |
