@@ -12,6 +12,7 @@ The below fields describe a simulation configuration:
 * **Heigth**:    Simulation field width
 * **Rows**:      Rows number used for simulation field partitioning
 * **Columns**:   Columns number used for simulation field partitioning
+* **Mode**:      Indicates the kind of partitioning to use
 
 # Strong scalability
 This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
