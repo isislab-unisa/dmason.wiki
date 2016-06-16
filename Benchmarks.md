@@ -38,4 +38,3 @@ Both rows and colums value changes following this mapping:
 |  32 |   4  |    8    |       1      |
 |  64 |   8  |    8    |       1      |
 | 128 |   8  |    8    |       2      |
-``
