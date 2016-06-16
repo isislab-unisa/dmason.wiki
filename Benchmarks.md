@@ -27,13 +27,14 @@ The banckmark has been performed wih the following configuration using a **unifo
 * **Columns**:   [1-8]
 
 Both rows and colums value changes following this mapping:
-
-`| LPs | Rows | Columns | LPs for node |`
-`|:---:|:----:|:-------:|:------------:|`
-`|  2  |   2  |    1    |       1      |`
-`|  4  |   2  |    2    |       1      |`
-`|  8  |   2  |    4    |       1      |`
-`|  16 |   4  |    4    |       1      |`
-`|  32 |   4  |    8    |       1      |`
-`|  64 |   8  |    8    |       1      |`
-`| 128 |   8  |    8    |       2      |`
+``
+| LPs | Rows | Columns | LPs for node |
+|:---:|:----:|:-------:|:------------:|
+|  2  |   2  |    1    |       1      |
+|  4  |   2  |    2    |       1      |
+|  8  |   2  |    4    |       1      |
+|  16 |   4  |    4    |       1      |
+|  32 |   4  |    8    |       1      |
+|  64 |   8  |    8    |       1      |
+| 128 |   8  |    8    |       2      |
+``
