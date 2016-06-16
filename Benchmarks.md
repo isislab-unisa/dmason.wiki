@@ -23,6 +23,6 @@ We used the following configuration to perform the test using a **uniform** part
 * **NumAgents**: 3 Bilions
 * **Width**:     1000
 * **Heigth**:    1000
-* **Rows**:      [1-128]
-* **Columns**:   [1-128]
+* **Rows**:      [1-8]
+* **Columns**:   [1-8]
 
