@@ -17,5 +17,5 @@ We have some simulation configurations to run. Each configuration has the follow
 * **NumAgents**: Number of agents to simulate
 * **Width**:     Simulation field width
 * **Heigth**:    Simulation field width
-* ** Rows **:      Rows number used for simulation field partitioning
-* ** Columns **:   Columns number used for simulation field partitioning
+* **Rows**:      Rows number used for simulation field partitioning
+* **Columns**:   Columns number used for simulation field partitioning
