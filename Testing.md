@@ -2,7 +2,7 @@ In this section will be provided and described some unit tests made on DMASON.
 
 Each test will expose the purpose and which parameter it will test.
 
-The test are divided by category:
+The tests are divided by category:
 
 - [Simulations][Simulations]
 - [DMASON-Core][DMASON-Core]
