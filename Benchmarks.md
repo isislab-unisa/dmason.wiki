@@ -7,7 +7,7 @@ HPC 8 DELL™ PowerEdge™ PowerEdge C6220:
 *     Hard Drive: 6 x 1TB
 *     Network: 2 x Intel Corporation I350 Gigabit, 2 x Intel Corporation 82599EB 10-Gigabit SFI/SFP+
 
-The field below describe a simulation configuration:
+The below fields describe a simulation configuration:
 * **AOI**:       Area of interest
 * **NumAgents**: Number of agents to simulate
 * **Width**:     Simulation field width
