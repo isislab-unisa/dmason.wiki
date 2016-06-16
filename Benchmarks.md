@@ -23,8 +23,6 @@ This banckmark has been performed wih the following configuration using an **uni
 * **NumAgents**: 3 Bilions
 * **Width**:     1000
 * **Heigth**:    1000
-* **Rows**:      [1-8]
-* **Columns**:   [1-8]
 
 Both rows and colums value changes following this mapping:
 
