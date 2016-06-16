@@ -10,7 +10,7 @@ Among the motivations to our focus on distributing the simulation on several mac
 ## Install DMASON
 To install DMASON you need download [Apache Maven](https://maven.apache.org/download.cgi) and the DMASON project from git repository. Now you have to run the following command in the main directory of DMason project
 
-` $ pathtomaven/bin/mvn -Dmaven.test.skip=true clean package `
+` $ path_to_apache-maven/bin/mvn -Dmaven.test.skip=true clean package `
 
 This command build project and create the #target folder in which you can find the executable jar for DMASON
 
