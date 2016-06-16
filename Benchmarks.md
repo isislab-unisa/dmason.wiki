@@ -18,11 +18,21 @@ The below fields describe a simulation configuration:
 This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
 
 
-We used the following configuration to perform the test using a **uniform** partitioning:
-* **AOI**:      10
+The banckmark has been performed wih the following configuration using a **uniform** partitioning:
+* **AOI**:       10
 * **NumAgents**: 3 Bilions
 * **Width**:     1000
 * **Heigth**:    1000
 * **Rows**:      [1-8]
 * **Columns**:   [1-8]
 
+Both rows and colums value changes following this mapping:
+| LPs | Rows | Columns | LPs for node |
+|:---:|:----:|:-------:|:------------:|
+|  2  |   2  |    1    |       1      |
+|  4  |   2  |    2    |       1      |
+|  8  |   2  |    4    |       1      |
+|  16 |   4  |    4    |       1      |
+|  32 |   4  |    8    |       1      |
+|  64 |   8  |    8    |       1      |
+| 128 |   8  |    8    |       2      |
