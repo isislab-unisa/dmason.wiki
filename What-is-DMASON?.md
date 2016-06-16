@@ -14,4 +14,4 @@ To install DMASON you need download [Apache Maven](https://maven.apache.org/down
 
 This command build project and create the #target folder in which you can find the executable jar for DMASON
 
-## Launch DMASON 
+## Execute DMASON 
