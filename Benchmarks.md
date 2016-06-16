@@ -1,5 +1,5 @@
 In this section will be shown some benckmarks used for testing DMASON. For each of them will be provided a description and the reasons.
-Each test was running on a:
+Each test was running on a cluster with the following features:
 
 HPC 8 DELL™ PowerEdge™ PowerEdge C6220:
 *     Processors: 2 x Intel(R) Xeon E5-2680, 8C, 2.7GHz, 20M Cache;
