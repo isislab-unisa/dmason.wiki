@@ -17,7 +17,7 @@ The below fields describe a simulation configuration:
 This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
 
 
-We used the following configuration to perform the test:
+We used the following configuration to perform the test using a **uniform** partitioning:
 * **AOI**:      10
 * **NumAgents**: 3 Bilions
 * **Width**:     1000
