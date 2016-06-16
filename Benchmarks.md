@@ -18,7 +18,7 @@ The below fields describe a simulation configuration:
 This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
 
 
-The banckmark has been performed wih the following configuration using a **uniform** partitioning:
+This banckmark has been performed wih the following configuration using an **uniform** partitioning:
 * **AOI**:       10
 * **NumAgents**: 3 Bilions
 * **Width**:     1000
