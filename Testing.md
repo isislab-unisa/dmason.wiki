@@ -6,5 +6,5 @@ The test are divided by category:
 
 - [Simulations][Simulations]
 - [DMASON-Core][DMASON-Core]
-[Simulations]: <https://github.com/isislab-unisa/dmason/wiki/Testing-Simulation>
+[Simulations]: <https://github.com/isislab-unisa/dmason/wiki/Testing-Simulations>
 [DMASON-Core]: <http://>
