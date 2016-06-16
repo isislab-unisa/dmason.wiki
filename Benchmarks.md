@@ -17,3 +17,11 @@ The below fields describe a simulation configuration:
 
 # Strong scalability
 This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
+
+We used the following configuration to perform the test:
+* **AOI**:      10
+* **NumAgents**: 3 Bilions
+* **Width**:     1000
+* **Heigth**:    1000
+* **Rows**:      [1-8]
+* **Columns**:   [1-8]
