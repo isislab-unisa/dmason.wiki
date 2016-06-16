@@ -13,9 +13,9 @@ HPC 8 DELL™ PowerEdge™ PowerEdge C6220:
 This benchmark is useful for pushing the system to the extreme and measuring the its capability when it is used for a massive amount of work. 
 
 We have some simulation configurations to run. Each configuration has the following fields:
-* ** AOI **:       Area of interest
-* ** NumAgents **: Number of agents to simulate
-* ** Width **:     Simulation field width
-* ** Heigth **:    Simulation field width
+* **AOI**:       Area of interest
+* **NumAgents**: Number of agents to simulate
+* **Width**:     Simulation field width
+* **Heigth**:    Simulation field width
 * ** Rows **:      Rows number used for simulation field partitioning
 * ** Columns **:   Columns number used for simulation field partitioning
