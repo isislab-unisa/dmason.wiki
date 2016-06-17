@@ -14,4 +14,4 @@
 [sysmanagement]: <https://github.com/isislab-unisa/dmason/wiki/System-Management>
 [sim_models]: <https://github.com/isislab-unisa/dmason/wiki/Simulation-Models>
 [benchmarks]: <https://github.com/isislab-unisa/dmason/wiki/Benchmarks>
-[test]: <https://github.com/isislab-unisa/dmason/wiki/Testing>
+[test]: <https://github.com/isislab-unisa/dmason/wiki/Unit-Tests>
