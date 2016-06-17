@@ -20,7 +20,7 @@ This benchmark is useful for pushing the system to the extreme and measuring the
 
 This banckmark has been performed wih the following configuration using an **uniform** partitioning:
 * **AOI**:       10
-* **NumAgents**: 3 Bilions
+* **NumAgents**: 3 Milions
 * **Width**:     1000
 * **Heigth**:    1000
 
