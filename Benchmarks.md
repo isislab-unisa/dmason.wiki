@@ -39,6 +39,9 @@ Both rows and colums value changes following this mapping:
 **Each simulation has performed for 10 minutes**.
 
 **Flockers**
+
 **Particles**
+
 **Ants Foraging**
+
 **Sir**
