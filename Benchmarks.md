@@ -36,4 +36,4 @@ Both rows and colums value changes following this mapping:
 |  64 |   8  |    8    |       4      |
 | 128 |  16  |    8    |       8      |
 
-**Each simulation tested has performed for 10 minutes**.
+**Each simulation has performed for 10 minutes**.
