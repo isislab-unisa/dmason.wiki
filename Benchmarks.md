@@ -35,3 +35,5 @@ Both rows and colums value changes following this mapping:
 |  32 |   4  |    8    |       2      |
 |  64 |   8  |    8    |       4      |
 | 128 |  16  |    8    |       8      |
+
+** Each simulation tested has performed for 10 minutes. **
