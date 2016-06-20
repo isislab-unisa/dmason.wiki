@@ -36,12 +36,14 @@ Both rows and colums value changes following this mapping:
 |  64 |   8  |    8    |       4      |
 | 128 |  16  |    8    |       8      |
 
-**Each simulation has performed for 10 minutes**.
+**Each simulation was performed for 10 minutes**.
 
-**Flockers**
-
-**Particles**
-
-**Ants Foraging**
-
-**Sir**
+|    **Flockers**   |
+|:-----------------:|
+|                   |
+| **Ants Foraging** |
+|                   |
+|      **SIR**      |
+|                   |
+|   **Particles**   |
+|                   |
