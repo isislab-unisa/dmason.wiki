@@ -5,7 +5,7 @@ This section will describe the main simulation models used for testing DMASON.
 A list of them is described below:
 
 
-<table>
+<table width="600">
   <tr>
     <th/>
     <th>Description</th>
