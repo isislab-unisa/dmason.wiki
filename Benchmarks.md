@@ -44,7 +44,3 @@ Both rows and colums value changes following this mapping:
 ***
 ![](https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/benchmarks/ants.png)
 
-***
-
-
-***
