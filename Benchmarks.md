@@ -27,7 +27,7 @@ This banckmark has been performed wih the following configuration using an **uni
 Both rows and colums value changes following this mapping:
 
 
-| LPs | Rows | Columns | LPs for node |
+| LPs | Rows | Columns | LPs per node |
 |:---:|:----:|:-------:|:------------:|
 |  4  |   2  |    2    |       1      |
 |  8  |   2  |    4    |       2      |
