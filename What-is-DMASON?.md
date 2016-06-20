@@ -12,6 +12,7 @@ To install DMASON you need download [Apache Maven](https://maven.apache.org/down
 
 ` $ path_to_apache-maven/bin/mvn -Dmaven.test.skip=true clean package `
 
-This command build project and create the #target folder in which you can find the executable jar for DMASON
+This command builds project and creates a folder called target in which you can find the executable jar for DMASON
+Note: you have to download a version of Apache ActivemQ greater or equal to 5.12.3 
 
 ## Execute DMASON 
