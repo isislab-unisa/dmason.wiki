@@ -38,12 +38,13 @@ Both rows and colums value changes following this mapping:
 
 **Each simulation was performed for 10 minutes**.
 
-|    **Flockers**   |
-|:-----------------:|
-|                   |
-| **Ants Foraging** |
-|                   |
-|      **SIR**      |
-|                   |
-|   **Particles**   |
-|                   |
+
+![](https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/benchmarks/Flockers.png)
+
+***
+![](https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/benchmarks/ants.png)
+
+***
+
+
+***
