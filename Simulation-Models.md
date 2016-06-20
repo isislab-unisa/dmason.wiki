@@ -7,12 +7,11 @@ A list of them is described below:
 
 <style type="text/css">
 .tg  {border-spacing:0; font-size:12px;}
-.tg td{border-style:solid;border-width:1px;}
+
 .tg th{font-size:12px;}
 
 .tg .tg-textBoldCentered {text-align:center; font-weight:bold;}
 .tg .tg-hgcj {font-weight:bold}
-.tg .td {text-align:left; margin:0px;}
 </style>
 <table class="tg">
   <tr>
