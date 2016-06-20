@@ -13,6 +13,7 @@ A list of them is described below:
 .tg .tg-hgcj{font-weight:bold;text-align:center}
 .tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
 .tg .tg-yw4l{vertical-align:top}
+img { width="400px"; height="400px"}
 </style>
 <table class="tg">
   <tr>
@@ -21,7 +22,7 @@ A list of them is described below:
     <th class="tg-amwm">Features</th>
   </tr>
   <tr>
-    <td class="tg-hgcj"><b>Flockers</b><br><br><img src="https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/flockers.gif" alt="Flockers" width="500" height="200" ></td>
+    <td class="tg-hgcj"><b>Flockers</b><br><br><img src="https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/flockers.gif" alt="Flockers" ></td>
     <td class="tg-031e">Boids is an artificial life program, developed by Craig Reynolds in 1986, which simulates the flocking behaviour of birds. The basic flocking model consists of three simple steering behaviors which describe how an individual boid maneuvers based on the positions and velocities its nearby flockmates.</td>
     <td class="tg-yw4l">The model presents a good agents distribution on the field. In fact the agents make a few flocks which move on whole field making it computationally well balanced.  Another feature of this model is the amount of work load for each agent, indeed each one must compute its direction in according to its neighbours, so for a high number of neighbours the the work load grows.</td>
   </tr>
