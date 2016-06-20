@@ -7,8 +7,8 @@ A list of them is described below:
 
 <style type="text/css">
 .tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg td{font-family:Arial, sans-serif;font-size:12px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal; width="200" height="200"}
+.tg th{font-family:Arial, sans-serif;font-size:12px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
 .tg .tg-s6z2{text-align:center}
 .tg .tg-hgcj{font-weight:bold;text-align:center}
 .tg .tg-amwm{font-weight:bold;text-align:center;vertical-align:top}
@@ -22,7 +22,7 @@ img { width="400px"; height="400px"}
     <th class="tg-amwm">Features</th>
   </tr>
   <tr>
-    <td class="tg-hgcj"><b>Flockers</b><br><br><img src="https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/flockers.gif" alt="Flockers" ></td>
+    <td class="tg-hgcj">Flockers<br><br><img src="https://raw.githubusercontent.com/isislab-unisa/dmason/master/resources/image/flockers.gif" alt="Flockers" ></td>
     <td class="tg-031e">Boids is an artificial life program, developed by Craig Reynolds in 1986, which simulates the flocking behaviour of birds. The basic flocking model consists of three simple steering behaviors which describe how an individual boid maneuvers based on the positions and velocities its nearby flockmates.</td>
     <td class="tg-yw4l">The model presents a good agents distribution on the field. In fact the agents make a few flocks which move on whole field making it computationally well balanced.  Another feature of this model is the amount of work load for each agent, indeed each one must compute its direction in according to its neighbours, so for a high number of neighbours the the work load grows.</td>
   </tr>
