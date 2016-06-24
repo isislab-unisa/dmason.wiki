@@ -166,21 +166,6 @@ public class DParticles extends DistributedState<Int2D> {
     	gridHeight=params.getHeight();
     } 
     
-    /**
-	 * DParticles
-	 * 
-	 * @param params general in order to build a distributed field
-	 * @param list   list parameters for this simulation 
-	 * @param prefix a string added to topic to generate an unique topic for this simulation 
-	 */
-    public DParticles(GeneralParam params,List<EntryParam<String,Object>>list,String prefix)
-    {    	
-    	super(params,new DistributedMultiSchedule<Int2D>(),prefix,params.getConnectionType());
-    	this.MODE=params.getMode();
-    	gridWidth=params.getWidth();
-    	gridHeight=params.getHeight();
-    	topicPrefix=prefix;
-    }
     
     @Override
     public void start(){
