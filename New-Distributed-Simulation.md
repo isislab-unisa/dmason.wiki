@@ -199,14 +199,30 @@ public class DParticles extends DistributedState<Int2D> {
       
      DParticle p=new DParticle(this);
         
-     while(particles.size() != super.NUMAGENTS){		
-        p.setPos(particles.getAvailableRandomLocation());
-        p.xdir = random.nextInt(3)-1;
-        p.ydir = random.nextInt(3)-1;
+     int agentsToCreate=0;
+     int remainder=super.NUMAGENTS%super.NUMPEERS; 
 
-        if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
-        {		
-          schedule.scheduleOnce(schedule.getTime()+1.0,p);
+     if(remainder==0){  
+	agentsToCreate= super.NUMAGENTS / super.NUMPEERS;
+     }
+
+     else if(remainder!=0 && TYPE.pos_i==0 && TYPE.pos_j==0){ 
+       agentsToCreate= (super.NUMAGENTS / super.NUMPEERS)+remainder;
+     }
+	
+     else{
+       agentsToCreate= super.NUMAGENTS / super.NUMPEERS;
+     }
+
+		
+     while(particles.size() != agentsToCreate)		
+     p.setPos(particles.getAvailableRandomLocation());
+     p.xdir = random.nextInt(3)-1;
+     p.ydir = random.nextInt(3)-1;
+
+     if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
+     {		
+        schedule.scheduleOnce(schedule.getTime()+1.0,p);
            		
           if(particles.size() != super.NUMAGENTS) p=new DParticle(this);
         }
