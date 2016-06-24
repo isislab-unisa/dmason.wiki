@@ -198,7 +198,11 @@ public class DParticles extends DistributedState<Int2D> {
      }catch (DMasonException e) { e.printStackTrace();}
       
      DParticle p=new DParticle(this);
-        
+     
+     //split the particles in distributed fields
+     //the number of agents for each field is totalAgents/(rows*columns)
+     //the remainder of division will assign to cell 0-0  
+    
      int agentsToCreate=0;
      int remainder=super.NUMAGENTS%super.NUMPEERS; 
 
@@ -216,9 +220,10 @@ public class DParticles extends DistributedState<Int2D> {
 
 		
      while(particles.size() != agentsToCreate)		
-     p.setPos(particles.getAvailableRandomLocation());
-     p.xdir = random.nextInt(3)-1;
-     p.ydir = random.nextInt(3)-1;
+       
+        p.setPos(particles.getAvailableRandomLocation());
+        p.xdir = random.nextInt(3)-1;
+        p.ydir = random.nextInt(3)-1;
 
      if(particles.setObjectLocation(p, new Int2D(p.pos.getX(),p.pos.getY())))
      {		
