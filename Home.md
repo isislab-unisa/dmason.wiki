@@ -2,7 +2,7 @@
 
 - [What is DMASON?][whatisdmason]
 - [Releases History][releases]
-- [Make new Distributed simulation from MASON simulation][newsimulation]
+- [Make new distributed simulation from MASON simulation][newsimulation]
 - [System Management][sysmanagement]
 - [Simulation Models][sim_models]
 - [Benchmarks][benchmarks]
