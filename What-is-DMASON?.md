@@ -15,8 +15,12 @@ To install DMASON you need download [Apache Maven](https://maven.apache.org/down
 This command builds project and creates a folder called target in which you can find the executable jar for DMASON
 Note: you have to download a version of Apache ActivemQ greater or equal to 5.12.2 
 
-## Execute DMASON on local node
+## Execute DMASON 
 
+### DMASON on local node
+Start ActivemQ 
+Write or select you Distributed Mason simulation and run the main class
+ 
 ### DMASON on cluster
 To run DMASON on cluster, you can follow these steps 
 
