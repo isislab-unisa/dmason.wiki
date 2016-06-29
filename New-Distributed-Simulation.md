@@ -110,7 +110,7 @@ public void step(SimState state) {
 
 The class Particles extends the SimState class while the class DParticles extends DistributedState, parameterized with Int2D object-type.
 
-The class DParticles contains three other variables indicating, respectively, width and height of the field and the way of partitioning the field (that can be one or two dimensional). Particles has just one constructor that has as parameter the random generator seed while DParticles constructor has as input a GeneralParams object, which wraps several parameters specific for the distributed simulation (e.g. network address, port, etc...).
+The class DParticles contains three other variables indicating, respectively, width and height of the field and the way of partitioning the field (that can be one or two dimensional). Particles has just one constructor that has as parameter the random generator seed while DParticles constructor has as input a GeneralParams object, which wraps several parameters specific for the distributed simulation (e.g. network address, port, etc...) and a String object, which is an unique identifier for simulation messages in Apache ActiveMQ communication system.
 
 In order to divide the agents(the particles) in distributed fields, this example splits equally the agents in the fields with a division. If the division have a remainder, this "remainder agents" will assign to a cell (in this example at the cell with ID 0-0). 
 
