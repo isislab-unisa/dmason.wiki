@@ -112,7 +112,7 @@ The class Particles extends the SimState class while the class DParticles extend
 
 The class DParticles contains three other variables indicating, respectively, width and height of the field and the way of partitioning the field (that can be one or two dimensional). Particles has just one constructor that has as parameter the random generator seed while DParticles constructor has as input a GeneralParams object, which wraps several parameters specific for the distributed simulation (e.g. network address, port, etc...) and a String object, which is an unique identifier for simulation messages in Apache ActiveMQ communication system.
 
-In order to divide the agents(the particles) in distributed fields, this example splits equally the agents in the fields with a division. If the division have a remainder, this "remainder agents" will assign to a cell (in this example at the cell with ID 0-0). 
+In order to divide the agents(the particles) in the distributed field, this example splits equally the agents in in the cells of the distributed field with a division. If the division have a remainder, this "remainder agents" will assign to a cell (in this example at the cell with ID 0-0). 
 
 In Particles there are two fields, the first containing the agents, the second one containing the trails. The creation of the fields and the placement of the agents in them are carried out by a simple loop that instantiates new particles with a random position and direction and place them in the proper field.
 
