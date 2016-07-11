@@ -1,4 +1,4 @@
-#DMASON Documentation
+#Documentation
 
 - [What is DMASON?][whatisdmason]
 - [Releases History][releases]
