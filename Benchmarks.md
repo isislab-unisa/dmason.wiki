@@ -9,7 +9,7 @@ The below fields describe a simulation configuration:
 * **AOI**:       Area of interest
 * **NumAgents**: Number of agents to simulate
 * **Width**:     Simulation field width
-* **Heigth**:    Simulation field width
+* **Heigth**:    Simulation field heigth
 * **Rows**:      Rows number used for simulation field partitioning
 * **Columns**:   Columns number used for simulation field partitioning
 * **Mode**:      Indicates the kind of partitioning to use
