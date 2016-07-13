@@ -46,9 +46,18 @@ $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipsla
 ```
 
 - **M** is the max number of available LPs that the slave nodes can execute
-- **ipslave{1-N}** is the ip of the machines on which run DMASON as Worker (Optional)
+- **ipslave{1-N}** is the ip of the machines on which runs DMASON as Worker (Optional)
+
+
+### Exporting and running own simulation
+To export your simulation:
+1. "Right-click" > "Export" on simulation package
+2. Select "Jar File" under "Java" folder in "Export" view, than press the "Next" button
+3. Select the export destination and press the "Finish" button
+4. For how to run own simulation from System Management, read [here][sm.monitoring]
 
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
 [maven]: <https://maven.apache.org/>
 [systemmanagement]: <https://github.com/isislab-unisa/dmason/wiki/System-Management>
+[sm.monitoring]: <https://github.com/isislab-unisa/dmason/wiki/System-Management#monitoring>
