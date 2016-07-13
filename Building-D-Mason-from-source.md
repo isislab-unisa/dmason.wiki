@@ -17,9 +17,11 @@ The following tutorial will guide you through the download and setup of the D-MA
 8. Fille the "Project name" field in "Import Project" section and press "Fisish" button
 9. Right-click on project > "Configure" > "Convert to Maven Project"
 
-Now you can use DMASNON
+Now you can use DMASON
 
-
+### Launching DMASON
+DMASON is built upon four components: an ActiveMQ server, a Web Server, one or more Workers and a Master.
+In this tutorial, we’ll setup a DMASON simulation using two workers. Also, we will run all of the component on a single machine, but in a real simulation environment you may want to run the server and every worker on different hosts. 
 
 
 [eclipse]: <https://eclipse.org/downloads/>
