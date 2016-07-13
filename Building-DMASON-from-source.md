@@ -46,7 +46,7 @@ $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipsla
 ```
 
 - **M** is the max number of available LPs that the slave nodes can execute
-- **ipslave{1-N}** are the ip of the machines on which run DMASON as Worker (Optional)
+- **ipslave{1-N}** is the ip of the machines on which run DMASON as Worker (Optional)
 
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
