@@ -2,8 +2,8 @@ The following tutorial will guide you through the download and setup of the D-MA
 
 ### Prerequisites
 - [Eclipse "Mars" or newer][eclipse]
-- Subversion plug-in for Eclipse (it should already be included)
-- Apache Maven
+- [Subversion plug-in for Eclipse] (it should already be included in Eclipse)[svn]
+- [Apache Maven] (it should already be included in Eclipse)[maven]
 
 
 ### Downloading DMASON as Eclipse Project
@@ -23,3 +23,5 @@ Now you can use DMASNON
 
 
 [eclipse]: <https://eclipse.org/downloads/>
+[svn]: <http://subclipse.tigris.org/>
+[maven]: <https://maven.apache.org/>
