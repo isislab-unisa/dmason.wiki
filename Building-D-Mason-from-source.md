@@ -3,9 +3,10 @@ The following tutorial will guide you through the download and setup of the D-MA
 ### Prerequisites
 - [Eclipse "Mars" or newer][eclipse]
 - Subversion plug-in for Eclipse (it should already be included)
+- Apache Maven
 
 
-### Downloading D-MASON as Eclipse Project
+### Downloading DMASON as Eclipse Project
 1. Open menu "File" > "Import" and select "Projects from Git" under "Git" folder
 2. Select "Clone URI" and press the "Next" button
 3. In the "URI" field insert "https://github.com/isislab-unisa/dmason.git"
