@@ -9,7 +9,7 @@
 - [Testing][test]
 
 [whatisdmason]: <https://github.com/isislab-unisa/dmason/wiki/What-is-DMASON%3F>
-[releases]: <https://github.com/isislab-unisa/dmason/wiki/Releases-History>
+[releases]: <https://github.com/isislab-unisa/dmason/releases>
 [newsimulation]: <https://github.com/isislab-unisa/dmason/wiki/New-Distributed-Simulation>
 [sysmanagement]: <https://github.com/isislab-unisa/dmason/wiki/System-Management>
 [sim_models]: <https://github.com/isislab-unisa/dmason/wiki/Simulation-Models>
