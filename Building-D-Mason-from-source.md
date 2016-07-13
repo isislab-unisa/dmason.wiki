@@ -14,7 +14,7 @@ The following tutorial will guide you through the download and setup of the D-MA
 5. In "Branch Selection" view, select the branch on which you want work (master is the main branch), alternatively you can select all of them. Than press the "Next" button.
 6. Press the "Next" button in the "Local Destination" view.
 7. Wait until the download ends, than select "Import as general project" in "Wizard for project import" and press the "Next" button
-8. Assign a name to project in "Project name" field in "Import Project" section and press "Fisish" button
+8. Fille the "Project name" field in "Import Project" section and press "Fisish" button
 9. Right-click on project > "Configure" > "Convert to Maven Project"
 
 Now you can use DMASNON
