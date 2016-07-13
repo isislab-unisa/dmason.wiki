@@ -26,9 +26,8 @@ In this tutorial, we’ll setup a DMASON simulation using two workers. Also, we 
 
 ### Launching the ActiveMQ server
 We include the ActiveMQ library using the maven repository (see pom.xml file). The actual version is the 5.13.3.
-- From Eclipse
--- Run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/  package for running the ActiveMQ.
-- From jar
+From Eclipse run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/ package for running the ActiveMQ.
+
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
 [maven]: <https://maven.apache.org/>
