@@ -37,7 +37,16 @@ For launching the Master use the follow command:
 ```bash
    java -jar DMASON-X.X.jar -m master
 ```
+In this way, it's also available the [Web System Management][systemmanagement].
+
+### Launching the Worker(s)
+Using the jar file DMASON-X.X.jar available under the **target** folder run the follow command:
+```bash
+#M is the max number of available cells that the slave nodes can execute
+$ java -jar DMASON-3.1.jar -m worker -ip <ipactivemq> -p <portactivemq> -h <ipslave1 ipslave2 ... ipslaveN> -ns <M>
+```
 
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
 [maven]: <https://maven.apache.org/>
+[systemmanagement]: <https://github.com/isislab-unisa/dmason/wiki/System-Management>
