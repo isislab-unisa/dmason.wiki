@@ -42,10 +42,10 @@ In this way, it's also available the [Web System Management][systemmanagement].
 ### Launching the Worker(s)
 Using the jar file DMASON-X.X.jar available under the **target** folder run the follow command:
 ```bash
-#M is the max number of available LPs that the slave nodes can execute
-#ipslave{1-N} are the ip of the machines on which run DMASON as Worker 
 $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipslave1 ipslave2 ... ipslaveN -ns <M>
 ```
+**M** is the max number of available LPs that the slave nodes can execute
+**ipslave{1-N}** are the ip of the machines on which run DMASON as Worker (Optional)
 
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
