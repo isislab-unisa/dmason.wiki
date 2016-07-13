@@ -29,7 +29,14 @@ We include the ActiveMQ library using the maven repository (see pom.xml file). T
 
 From Eclipse run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/ package for running the ActiveMQ.
 
+### Launching the Master
+Using the jar file DMASON-X.X.jar available under the **target** folder it's possible to run Master and Worker(s). 
 
+For launching the Master using the command:
+
+```bash
+   java -jar DMASON-X.X.jar -m master
+```
 
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
