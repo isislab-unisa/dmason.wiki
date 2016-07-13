@@ -32,7 +32,7 @@ From Eclipse run the class ActiveMQStarter.java under it/isislab/dmason/experime
 ### Launching the Master
 Using the jar file DMASON-X.X.jar available under the **target** folder it's possible to run Master and Worker(s). 
 
-For launching the Master using the command:
+For launching the Master use the follow command:
 
 ```bash
    java -jar DMASON-X.X.jar -m master
