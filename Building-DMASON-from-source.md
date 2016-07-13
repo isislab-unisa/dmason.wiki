@@ -20,11 +20,14 @@ The following tutorial will guide you through the download and setup of the D-MA
 Now you can use DMASON
 
 ### Launching DMASON
-DMASON is built upon four components: an ActiveMQ server, a Web Server, one or more Workers and a Master.
+DMASON is built upon Three components: an ActiveMQ server, one or more Workers and a Master which include a Web Server.
 
 In this tutorial, we’ll setup a DMASON simulation using two workers. Also, we will run all of the component on a single machine, but in a real simulation environment you may want to run the server and every worker on different hosts. 
 
 ### Launching the ActiveMQ server
+We include the ActiveMQ library using the maven repository (see pom.xml file). The actual version is the 5.13.3.
+- From Eclipse
+--Run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/ package for running the ActiveMQ.
 
 [eclipse]: <https://eclipse.org/downloads/>
 [svn]: <http://subclipse.tigris.org/>
