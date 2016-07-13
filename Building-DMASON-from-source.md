@@ -51,6 +51,7 @@ $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipsla
 
 ### Exporting and running own simulation
 To export your simulation:
+
 1. "Right-click" > "Export" on simulation package
 2. Select "Jar File" under "Java" folder in "Export" view, than press the "Next" button
 3. Select the export destination and press the "Finish" button
