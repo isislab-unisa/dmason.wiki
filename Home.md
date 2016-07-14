@@ -2,7 +2,7 @@
 - [About DMASON?][whatisdmason]
 - [Releases History][releases]
 - [How to build source from Eclipse][building]
-- [How to run DMASON]
+- How to run DMASON
   * [from Eclipse][dmasoneclipse]
   * [from Jar file][dmasonjar]
 - [From MASON to DMASON: guide to how to make a distribute simulation][newsimulation]
