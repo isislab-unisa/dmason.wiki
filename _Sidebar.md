@@ -2,6 +2,7 @@
 - [About DMASON][whatisdmason]
 - [Releases History][releases]
 - [How to build source from Eclipse][building]
+- [Build DMASON jar][buildjar]
 - How to run DMASON
   * [from Eclipse][dmasoneclipse]
   * [from Jar file][dmasonjar]
@@ -14,6 +15,7 @@
 [whatisdmason]: <https://github.com/isislab-unisa/dmason/wiki/What-is-DMASON%3F>
 [releases]: <https://github.com/isislab-unisa/dmason/releases>
 [building]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source>
+[buildjar]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source#build-dmason-jar-with-maven>
 [dmasoneclipse]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source#launching-dmason-from-eclipse>
 [dmasonjar]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source#launching-dmason-from-jar-file>
 [newsimulation]: <https://github.com/isislab-unisa/dmason/wiki/New-Distributed-Simulation>
