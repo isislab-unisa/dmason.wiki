@@ -1,5 +1,4 @@
 
-- [About DMASON][whatisdmason]
 - [Releases History][releases]
 - [How to build source from Eclipse][building]
 - [Build DMASON jar][buildjar]
@@ -12,7 +11,6 @@
 - [Benchmarks][benchmarks]
 - [Testing Simulation][test]
 
-[whatisdmason]: <https://github.com/isislab-unisa/dmason/wiki/What-is-DMASON%3F>
 [releases]: <https://github.com/isislab-unisa/dmason/releases>
 [building]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source>
 [buildjar]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source#build-dmason-jar-with-maven>
