@@ -5,8 +5,8 @@
 - How to run DMASON
   * [from Eclipse][dmasoneclipse]
   * [from Jar file][dmasonjar]
-- [From MASON to DMASON: guide to how to make a distribute simulation][newsimulation]
-- [System Management: How to use it][sysmanagement]
+- [From MASON to DMASON][newsimulation]
+- [System Management][sysmanagement]
 - [Simulation Models][sim_models]
 - [Benchmarks][benchmarks]
 - [Testing Simulation][test]
