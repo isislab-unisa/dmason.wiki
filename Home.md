@@ -1,5 +1,5 @@
 
-- [About DMASON?][whatisdmason]
+- [About DMASON][whatisdmason]
 - [Releases History][releases]
 - [How to build source from Eclipse][building]
 - How to run DMASON
