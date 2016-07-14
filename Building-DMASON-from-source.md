@@ -57,6 +57,7 @@ From Eclipse run as Java application the class MasterServerMain.java under it/is
 
 ### Launching the Worker(s)
 From Eclipse run as Java application the class WorkerMain.java under it/isislab/dmason/experimentals/systemmanagement/master/ package for running the Master component.
+
 **Note**: the class requires some arguments, them are the following:
 - masterIP (default 127.0.0.1)
 - ActiveMQ listening port (default 61616)
