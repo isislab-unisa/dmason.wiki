@@ -24,7 +24,7 @@ DMASON is built upon Three components: an ActiveMQ server, one or more Workers a
 
 In this tutorial, we’ll setup a DMASON simulation using two workers. Also, we will run all of the component on a single machine, but in a real simulation environment you may want to run the server and every worker on different hosts. 
 
-### Launching the ActiveMQ server
+### Launching the ActiveMQ server (only for local test)
 We include the ActiveMQ library using the maven repository (see pom.xml file). The actual version is the 5.13.3.
 
 From Eclipse run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/ package for running the ActiveMQ.
@@ -37,7 +37,7 @@ For launching the Master use the follow command:
 ```bash
    java -jar DMASON-X.X.jar -m master
 ```
-In this way, it's also available the [Web System Management][systemmanagement].
+In this way, it's available the ActiveMQ server and the [Web System Management][systemmanagement].
 
 ### Launching the Worker(s)
 Using the jar file DMASON-X.X.jar available under the **target** folder run the follow command:
