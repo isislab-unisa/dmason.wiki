@@ -117,10 +117,7 @@ or you can launch this command on each slave node
 $ java -jar DMASON-3.1.jar -m worker -ip <ipactivemQ> -p <portActivemq> -ns M
 ```
 
-where M is the max number of available cells that the slave nodes can execute.
-
-#Release notes
-Please use the Apache ActiveMQ [5.13.3] (http://activemq.apache.org/activemq-5133-release.html) version, or version greater than or equal to 5.12.2.
+where M is the max number of available LPs that the slave nodes can execute.
 
 ### Exporting and running own simulation
 To export your simulation:
