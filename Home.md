@@ -1,23 +1,9 @@
+#DMASON
 
-- [About DMASON][whatisdmason]
-- [Releases History][releases]
-- [How to build source from Eclipse][building]
-- How to run DMASON
-  * [from Eclipse][dmasoneclipse]
-  * [from Jar file][dmasonjar]
-- [From MASON to DMASON: guide to how to make a distribute simulation][newsimulation]
-- [System Management: How to use it][sysmanagement]
-- [Simulation Models][sim_models]
-- [Benchmarks][benchmarks]
-- [Testing Simulation][test]
+DMASON is a parallel version of the [MASON](http://cs.gmu.edu/~eclab/projects/mason/) library for writing and running simulations of Agent based simulation models.
 
-[whatisdmason]: <https://github.com/isislab-unisa/dmason/wiki/What-is-DMASON%3F>
-[releases]: <https://github.com/isislab-unisa/dmason/releases>
-[building]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source>
-[dmasoneclipse]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source#launching-dmason-from-eclipse>
-[dmasonjar]: <https://github.com/isislab-unisa/dmason/wiki/Building-DMASON-from-source#launching-dmason-from-jar-file>
-[newsimulation]: <https://github.com/isislab-unisa/dmason/wiki/New-Distributed-Simulation>
-[sysmanagement]: <https://github.com/isislab-unisa/dmason/wiki/System-Management>
-[sim_models]: <https://github.com/isislab-unisa/dmason/wiki/Simulation-Models>
-[benchmarks]: <https://github.com/isislab-unisa/dmason/wiki/Benchmarks>
-[test]: <https://github.com/isislab-unisa/dmason/wiki/Testing-Simulations>
+Agent-based simulation models are an increasingly popular tool for research and management in many, different and diverse ﬁelds. In executing such simulations the “speed” is one of the most general and important issues. The traditional answer to this issue is to invest resources in deploying a dedicated installation of dedicated computers. D-MASON is a parallel version of the MASON, a library for writing and running Agent-Based simulations. D-MASON is designed to harness unused PCs for increased performances.
+
+## Why Distributed MASON?
+
+Among the motivations to our focus on distributing the simulation on several machines, we can underline how the need for efficiency among the Agent-Based modeling tools is well recognized in literature: many reviews of state-of-the-art frameworks place “speed” upfront as one of the most general and important issues. While a consistent work has been done to allow the distribution of agents on several computing nodes, our approach here is different in principle: we want to introduce the distribution at the framework level, so that the scientists that use the framework (domain experts but with limited knowledge of computer programming and systems) can be unaware of such distribution.
