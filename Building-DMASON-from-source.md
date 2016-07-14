@@ -26,7 +26,6 @@ To install DMASON you need download [Apache Maven](https://maven.apache.org/down
 ` $ path_to_apache-maven/bin/mvn -Dmaven.test.skip=true clean package `
 
 This command builds project and creates a folder called target in which you can find the executable jar for DMASON
-Note: you have to download a version of Apache ActivemQ greater or equal to 5.12.2
 
 ## Launching DMASON (from jar file)
 DMASON is built upon Three components: an ActiveMQ server, one or more Workers and a Master which include a Web Server.
@@ -100,7 +99,7 @@ On master node editing Apache ActivemQ configuration file 'resources/systemmanag
 On master node open a terminal e launch this command to start the master node
 
 ```sh
-$ java -jar DMASON-3.1.jar -m master
+$ java -jar DMASON-X.X.jar -m master
 ```
 In your web browser enter the address *http://127.0.0.1:8080* to start a Web UI of system management, if master node is on 127.0.0.1. You have to use latest version of *Google Chrome* or *Firefox* as web browser.   
 
@@ -108,13 +107,13 @@ Now, to start the slaves node you can open a new terminal on the master node and
 
 ```sh
 #M is the max number of available cells that the slave nodes can execute
-$ java -jar DMASON-3.1.jar -m worker -ip <ipactivemq> -p <portactivemq> -h <ipslave1 ipslave2 ... ipslaveN> -ns <M>
+$ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h <ipslave1 ipslave2 ... ipslaveN> -ns <M>
 ```
 or you can launch this command on each slave node 
 
 ```sh
 #M is the max number of available cells that the slave node can execute
-$ java -jar DMASON-3.1.jar -m worker -ip <ipactivemQ> -p <portActivemq> -ns M
+$ java -jar DMASON-X.X.jar -m worker -ip <ipactivemQ> -p <portActivemq> -ns M
 ```
 
 where M is the max number of available LPs that the slave nodes can execute.
