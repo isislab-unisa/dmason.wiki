@@ -6,7 +6,7 @@
   * [from Eclipse][dmasoneclipse]
   * [from Jar file][dmasonjar]
 - [From MASON to DMASON: guide to how to make a distribute simulation][newsimulation]
-- [System Management][sysmanagement]: How to use it
+- [System Management: How to use it][sysmanagement]
 - [Simulation Models][sim_models]
 - [Benchmarks][benchmarks]
 - [Testing Simulation][test]
