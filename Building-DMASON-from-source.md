@@ -17,9 +17,9 @@ The following tutorial will guide you through the download and setup of the D-MA
 8. Fille the "Project name" field in "Import Project" section and press "Fisish" button
 9. Right-click on project > "Configure" > "Convert to Maven Project"
 
-Now you can use DMASON
+Now you can use DMASON.
 
-## Launching DMASON
+## Launching DMASON (from jar file)
 DMASON is built upon Three components: an ActiveMQ server, one or more Workers and a Master which include a Web Server.
 
 In this tutorial, we’ll setup a DMASON simulation using two workers. Also, we will run all of the component on a single machine, but in a real simulation environment you may want to run the server and every worker on different hosts. 
@@ -34,7 +34,7 @@ For launching the Master use the follow command:
 ```
 In this way, it's available the ActiveMQ server and the [Web System Management][systemmanagement].
 
-### Launching the Worker(s)
+### Launching the Worker(s) 
 Using the jar file DMASON-X.X.jar available under the **target** folder run the follow command:
 ```bash
 $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipslave1 ipslave2 ... ipslaveN -ns <M>
@@ -43,7 +43,7 @@ $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipsla
 - **M** is the max number of available LPs that the slave nodes can execute
 - **ipslave{1-N}** is the ip of the machines on which runs DMASON as Worker (Optional)
 
-## On the fly from Eclipse
+## Launching DMASON (from Eclipse)
 It's possible to run each component from Eclipse for a local test
 
 ### Launching the ActiveMQ server
