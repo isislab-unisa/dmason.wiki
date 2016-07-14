@@ -24,11 +24,6 @@ DMASON is built upon Three components: an ActiveMQ server, one or more Workers a
 
 In this tutorial, we’ll setup a DMASON simulation using two workers. Also, we will run all of the component on a single machine, but in a real simulation environment you may want to run the server and every worker on different hosts. 
 
-### Launching the ActiveMQ server (only for local test)
-We include the ActiveMQ library using the maven repository (see pom.xml file). The actual version is the 5.13.3.
-
-From Eclipse run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/ package for running the ActiveMQ.
-
 ### Launching the Master
 Using the jar file DMASON-X.X.jar available under the **target** folder it's possible to run Master and Worker(s). 
 
@@ -47,6 +42,25 @@ $ java -jar DMASON-X.X.jar -m worker -ip <ipactivemq> -p <portactivemq> -h ipsla
 
 - **M** is the max number of available LPs that the slave nodes can execute
 - **ipslave{1-N}** is the ip of the machines on which runs DMASON as Worker (Optional)
+
+## On the fly from Eclipse
+It's possible to run each component from Eclipse for a local test
+
+### Launching the ActiveMQ server
+We include the ActiveMQ library using the maven repository (see pom.xml file). The actual version is the 5.13.3.
+
+From Eclipse run the class ActiveMQStarter.java under it/isislab/dmason/experimentals/systemmanagement/utils/activemq/ package for running the ActiveMQ.
+
+### Launching the Master
+
+From Eclipse run as Java application the class MasterServerMain.java under it/isislab/dmason/experimentals/systemmanagement/master/ package for running the Master component.
+
+### Launching the Worker(s)
+From Eclipse run as Java application the class WorkerMain.java under it/isislab/dmason/experimentals/systemmanagement/master/ package for running the Master component.
+**Note**: the class requires some arguments, them are the following:
+- masterIP (default 127.0.0.1)
+- ActiveMQ listening port (default 61616)
+- number of LPs to simulate (default 1)
 
 
 ### Exporting and running own simulation
