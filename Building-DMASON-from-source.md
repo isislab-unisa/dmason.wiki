@@ -19,13 +19,18 @@ The following tutorial will guide you through the download and setup of the D-MA
 
 Now you can use DMASON.
 
-## Build DMASON jar with Maven
+## Build DMASON with Maven
 
 To install DMASON you need download [Apache Maven](https://maven.apache.org/download.cgi) and the DMASON project from git repository. Now you have to run the following command in the main directory of DMason project
 
 ` $ path_to_apache-maven/bin/mvn -Dmaven.test.skip=true clean package `
 
 This command builds project and creates a folder called target in which you can find the executable jar for DMASON
+
+**Note**: To generate build without runs test suite:
+
+	$ mvn -Dmaven.test.skip=true clean package 
+
 
 ## Launching DMASON (from jar file)
 DMASON is built upon Three components: an ActiveMQ server, one or more Workers and a Master which include a Web Server.
