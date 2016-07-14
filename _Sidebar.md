@@ -5,7 +5,7 @@
 - How to run DMASON
   * [from Eclipse][dmasoneclipse]
   * [from Jar file][dmasonjar]
-- [How to run DMASON on cluster][cluster]
+- [DMASON on cluster][cluster]
 - [From MASON to DMASON][newsimulation]
 - [System Management][sysmanagement]
 - [Simulation Models][sim_models]
