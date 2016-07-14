@@ -73,7 +73,7 @@ From Eclipse run as Java application the class WorkerMain.java under it/isislab/
 - number of LPs to simulate (default 1)
 
 
-### DMASON on cluster
+## DMASON on cluster
 To run DMASON on cluster, you can follow these steps 
 
 
