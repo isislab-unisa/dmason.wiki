@@ -11,6 +11,7 @@ For each above mentioned functionalities, the System Management provides an own 
 - ***[Monitoring](#monitoring)***
 - ***[Simulations](#simulations)***
 - ***[History](#history)***
+- ***[Visualization](#visualization)***
 
 It is possible to switch from a page to another one by Control Panel, as in figure:
 
@@ -89,3 +90,5 @@ When the simulation is running, only a file log preview is available, but in the
 Either terminated or stopped simulations will be shown in this section. Here it is possible to download all the log files and to see summary informations, like the time which the simulation has taken to end.
 
 ![System Management: Simulation info](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/history/simulation_info_resume.png)
+
+## <a name="visualization"></a>Visualization
