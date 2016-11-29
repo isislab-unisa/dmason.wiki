@@ -11,7 +11,7 @@ For each above mentioned functionalities, the System Management provides an own 
 - ***[Monitoring](#monitoring)***
 - ***[Simulations](#simulations)***
 - ***[History](#history)***
-- ***[Visualization](#visualization)***
+- ***[Viewer](#viewer)***
 
 It is possible to switch from a page to another one by Control Panel, as in figure:
 
@@ -91,4 +91,6 @@ Either terminated or stopped simulations will be shown in this section. Here it 
 
 ![System Management: Simulation info](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/history/simulation_info_resume.png)
 
-## <a name="visualization"></a>Visualization
+## <a name="viewer"></a>Viewer
+
+While the simulation is running using the Viewer, it is possible to show the agents in the partitioning fields using the Viewer page. 
