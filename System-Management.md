@@ -92,5 +92,8 @@ Either terminated or stopped simulations will be shown in this section. Here it 
 ![System Management: Simulation info](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/history/simulation_info_resume.png)
 
 ## <a name="viewer"></a>Viewer
+![System Management: Viewer](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/viewer/viewer_page.png)
 
-While the simulation is running using the Viewer, it is possible to show the agents in the partitioning fields using the Viewer page. 
+
+While the simulation is running using the **Viewer**(Beta) page, it is possible to show the agents in the partitioning fields.
+ 
