@@ -95,6 +95,8 @@ Either terminated or stopped simulations will be shown in this section. Here it 
 While the simulation is running using the **Viewer**(Beta) page, it is possible to show the agents in the partitioning fields.
 ![System Management: Viewer](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/viewer/viewer_page.png)
 
+Using the scrollbar it is possible inspect all cells and all agents in the distributed fields during the simulation 
+
 ![System Management: Viewer Fields](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/viewer/fields.png)
 
  
