@@ -106,7 +106,9 @@ In **Settings** page, it is possible to set three types of DMASON options:
 - ***ActiveMQ***
 - ***Amazon AWS EC2***
 
-In *General* section, there's a checkbox allowing to enable performance tracing for runninG simulation: it shows in workers consoles a 4-tuple *(TYPE, STEP, COMP_TIME, COMM_TIME)*.
+![System Management: Settings](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/settings/settings.PNG)
+
+In *General* section, there's a checkbox allowing to enable performance tracing for running simulations: it shows in workers consoles a 4-tuple *(TYPE, STEP, COMP_TIME, COMM_TIME)*.
 
 In *ActiveMQ* section it's possible to set address and port for ActiveMQ server used for master-workers communication; by default, the embedded server is set at 0.0.0.0:61616 address.
 
