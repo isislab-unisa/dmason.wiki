@@ -1,4 +1,4 @@
-#**System Management**
+# **System Management**
 After running Master and Workers it is possible to manage them using the System Management, in particulary the user can do the following:
 - Monitor the workers status and new connected workers
 - View status and progress of the submitted simulations
@@ -12,6 +12,7 @@ For each above mentioned functionalities, the System Management provides an own 
 - ***[Simulations](#simulations)***
 - ***[History](#history)***
 - ***[Viewer](#viewer)***
+- ***[Settings](#settings)***
 
 It is possible to switch from a page to another one by Control Panel, as in figure:
 
@@ -99,4 +100,14 @@ Using the scrollbar it is possible inspect all cells and all agents in the distr
 
 ![System Management: Viewer Fields](https://github.com/isislab-unisa/dmason/blob/master/resources/systemmanagement/documentation/images/viewer/fields.png)
 
- 
+## <a name="settings"></a>Settings
+In **Settings** page, it is possible to set three types of DMASON options:
+- ***General***
+- ***ActiveMQ***
+- ***Amazon AWS EC2***
+
+In *General* section, there's a checkbox allowing to enable performance tracing for runninG simulation: it shows in workers consoles a 4-tuple *(TYPE, STEP, COMP_TIME, COMM_TIME)*.
+
+In *ActiveMQ* section it's possible to set address and port for ActiveMQ server used for master-workers communication; by default, the embedded server is set at 0.0.0.0:61616 address.
+
+In *Amazon AWS EC2* section it's possible to set the region where instantiate virtual machines, Amazon EC2 public and private key to let DMASON access to remote management console; by default, region set is us-east-1 (North Virginia).
