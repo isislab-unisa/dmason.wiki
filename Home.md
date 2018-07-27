@@ -1,4 +1,4 @@
-#DMASON
+# DMASON
 
 DMASON is a parallel version of the [MASON](http://cs.gmu.edu/~eclab/projects/mason/) library for writing and running simulations of Agent based simulation models.
 
